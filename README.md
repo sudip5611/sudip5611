@@ -1,4 +1,32 @@
-## Hi there 👋
+# Hi 👋, I'm Sudip Nandi
+
+🎓 B.Tech in Computational Mathematics (3rd Year) @ NIT Agartala  
+💻 Aspiring Software Developer  
+
+---
+
+## 🚀 Skills
+- Programming: C, C++, Python  
+- Web: HTML, CSS  
+- Core: Data Structures & Algorithms (DSA), SQL  
+
+---
+
+## 📌 Currently Working On
+- Improving DSA skills  
+- Building small projects in C/C++ and Web Development  
+
+---
+
+## 🎯 Goals
+- Crack good internships  
+- Become a strong problem solver  
+- Build real-world projects  
+
+---
+
+## 📫 Connect with me
+- LinkedIn: (https://www.linkedin.com/in/sudip-nandi-492213324?utm_source=share_via&utm_content=profile&utm_medium=member_android)## Hi there 👋
 
 <!--
 **sudip5611/sudip5611** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
