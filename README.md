@@ -1,7 +1,7 @@
 # Hi 👋, I'm Sudip Nandi
 
 🎓 B.Tech in Computational Mathematics (3rd Year) @ NIT Agartala  
-💻 Aspiring Software Developer  
+💻 Aspiring Software Developer , Aspiring Game Developer
 
 ---
 
